@@ -44,7 +44,7 @@ df = pd.DataFrame({
     'Current(A)': [8,10,10,5,12,9]
     })
 
-df['Result'] = np.where((df['Voltage(V)'].between(220,240)) & (df['Current(A)'] <= 10), 'OPERATE','DO NO OPERATE')
+df['Result'] = np.where((df['Voltage(V)'].between(220,240)) & (df['Current(A)'] <= 10), 'OPERATE','DO NOT OPERATE')
 
 print(df)
 
