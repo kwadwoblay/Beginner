@@ -47,3 +47,16 @@ df = pd.DataFrame({
 df['Result'] = np.where((df['Voltage(V)'].between(220,240)) & (df['Current(A)'] <= 10), 'OPERATE','DO NO OPERATE')
 
 print(df)
+
+#Excel IF with OR
+print('Question 5')
+
+df = pd.DataFrame({
+    'Transformer': ['T1','T2','T3','T4'],
+    'Loading(%)' : [75,92,80,95],
+    'Temperature(\u00B0C)': [65,70,85,88]
+    })
+
+df['Status'] = np.where((df['Loading(%)'] > 90) | (df['Temperature(\u00B0C)'] > 80), 'ALARM', 'NORMAL')
+
+print(df)
