@@ -15,3 +15,17 @@ choices = ['LOW','HIGH']
 df['Classification'] = np.select(conditions,choices,default='MEDIUM')
 
 print(df)
+
+#Spreadsheet charting
+Print('Question 5')
+
+df = pd.DataFrame({
+    'Days': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    'Energy (kWh)': [120, 145, 138, 160, 175]
+    })
+
+avg_ = mean(df['Energy (kWh)'])
+
+print(df)
+print(f'Average daily energy is {avg_}')
+
