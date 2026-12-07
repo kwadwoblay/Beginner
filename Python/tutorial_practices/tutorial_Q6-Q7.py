@@ -32,15 +32,15 @@ low_day = df['Energy (kWh)'].idxmin()
 
 print(df)
 print(f'Average daily energy is {avg_}')
-print(f'Highest: {high} kWh on {high_day}')
-print(f'Lowest: {low} kWh on {low_day}')
+print(f'Highest: {high} kWh on {df.loc[high_day, 'Days']}')
+print(f'Lowest: {low} kWh on {df.loc[low_day, 'Days']}')
 
 
 #plot 
-plt.plot(df['Days'], df['Energy (kWh)'], marker = '2')
-plt.title("line Chart")
+plt.plot(df['Days'], df['Energy (kWh)'], marker = 'o')
+plt.title("Daily Energy For The Week")
 plt.xlabel('Days')
-plt.ylabel('Energy (kWd)')
+plt.ylabel('Energy (kWh)')
 plt.grid()
-#plt.savefig("Python/graph_images/tutorialQuestion6Chart.png")
+plt.savefig("Python/graph_images/tutorialQuestion7Chart.png")
 plt.show()
