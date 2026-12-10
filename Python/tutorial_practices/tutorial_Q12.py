@@ -5,10 +5,10 @@ voltage = input('Enter Voltage: ')
 try:
     voltage = float(voltage)
 
-    if voltage >= 220 and voltage <= 240:
+    if 220 <= voltage <= 240:
         print('Voltage acceptable')
     else:
         print('Voltage unacceptable')
 
 except ValueError:
-    print('Voltage as to be a Number')
+    print('Voltage has to be a Number')
