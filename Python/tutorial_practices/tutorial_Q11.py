@@ -2,11 +2,11 @@
 import numpy as np
 import matplotlib.pyplot as plt 
 
-time = np.arange(0,2*np.pi,np.pi/100)
+time = np.arange(0,2*np.pi+1,np.pi/100)
 y_function = np.sin(time)
 
 plt.plot(time,y_function, label= 'y = sin(t)', linestyle = '--', lw = 2, color = 'black')
-plt.xlabel('Time (s)')
+plt.xlabel('Radians')
 plt.ylabel('Sine Function')
 plt.title('Sine against Time')
 plt.legend()
