@@ -21,7 +21,6 @@ print(f'Sum = {sum_}, Average = {avg_}, Minimum = {min_}, Maximum = {max_}')
 
 print('Question 2')
 current = 4
-current_2 = 6
 
 df = pd.DataFrame({
     'Resistance': [10,15,20,25,30]
@@ -30,6 +29,7 @@ df['Voltage(V)'] = df['Resistance']*current
 
 print('When current is 6A')
 
+current_2 = 6
 df = pd.DataFrame({
     'Resistance': [10,15,20,25,30]
     })
