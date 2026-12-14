@@ -5,12 +5,12 @@ import numpy as np
 #Variables and basic arithmetic
 print('Question 8')
 voltage, current, resistance  = 230, 8, 15
-power = voltage*current
+power = voltage*current/1000
 resistance_cal = voltage/current
 time = 6 #in hours
 energy = power*time 
 
-print(f'Power: {power} W\nResistance: {resistance_cal} \u03A9 \nEnergy: {energy} Wh')
+print(f'Power: {power} kW\nResistance: {resistance_cal} \u03A9 \nEnergy: {energy:.02f} kWh')
 
 #Vectors and element-wise operations
 print('\nQuestion 9')
@@ -21,7 +21,7 @@ avg_ = power.mean()
 max_ = power.max()
 min_ = power.min()
 
-print(f'Power = {power} \nMaximun Power: {max_} \nMinimum Power: {min_} \nAverage Power: {avg_}')
+print(f'Power = {power} \nMaximum Power: {max_} \nMinimum Power: {min_} \nAverage Power: {avg_}')
 
 #Matrix creation and indexing:
 print('\nQuestion 10')
