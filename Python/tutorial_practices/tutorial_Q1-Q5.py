@@ -27,6 +27,8 @@ df = pd.DataFrame({
     })
 df['Voltage(V)'] = df['Resistance']*current
 
+print(df)
+
 print('When current is 6A')
 
 current_2 = 6
